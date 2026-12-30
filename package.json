@@ -1,0 +1,18 @@
+{
+  "name": "perfume-title-parser",
+  "version": "0.1.0",
+  "description": "Reads volume, concentration, tester and set flags from perfume shop titles",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "test": "tsc && node --test title.test.mjs"
+  },
+  "devDependencies": { "typescript": "^5.6.0" }
+}
